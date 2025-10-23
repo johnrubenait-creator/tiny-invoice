@@ -1,3 +1,0 @@
-module.exports=[60350,a=>{"use strict";var b=a.i(87924);function c(){return(0,b.jsxs)("div",{className:"max-w-4xl mx-auto p-4",children:[(0,b.jsx)("h1",{className:"text-3xl font-bold",children:"Welcome to Tiny Invoice"}),(0,b.jsxs)("p",{className:"text-gray-600",children:["Go to ",(0,b.jsx)("a",{href:"/invoice",children:"Invoice Generator"})," to create an invoice."]})]})}a.s(["default",()=>c])}];
-
-//# sourceMappingURL=app_page_tsx_55b2e5ee._.js.map
